@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "497831081457",
+    "project_id": "matatuapp-51db5",
+    "storage_bucket": "matatuapp-51db5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497831081457:android:232a8c50e1f48d37650050",
+        "android_client_info": {
+          "package_name": "com.okeyo.matatutransport"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB93x6505zzRcFzsJy9FL46HvNwsCA2VlA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
